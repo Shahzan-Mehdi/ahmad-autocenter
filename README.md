@@ -20,9 +20,8 @@ A modern, responsive, and SEO-friendly ecommerce website for Ahmed Autoparts - Y
 ![Cart Page](./screenshots/cart.png)
 
 ### 📞 Contact Page
-![Contact Page](./screenshots/contact.png)
+![Contact Page](./screenshots/contact.png
 
-## 🌟 Features
 
 ### Core Features
 - ✅ **Responsive Design** - Optimized for Mobile, Tablet, and Desktop
