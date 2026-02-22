@@ -2,26 +2,6 @@
 
 A modern, responsive, and SEO-friendly ecommerce website for Ahmed Autoparts - Your trusted source for genuine motorcycle spare parts in India.
 
-## 📸 Website Preview
-
-### 🏠 Home Page
-![Home Page](./screenshots/home.png)
-
-### 🛒 Products Page
-![Products Page](./screenshots/products.png)
-
-### 👨‍💼 Admin Dashboard
-![Admin Dashboard](./screenshots/admin.png)
-
-### 🔐 Login Page
-![Login Page](./screenshots/login.png)
-
-### 🛍 Cart Page
-![Cart Page](./screenshots/cart.png)
-
-### 📞 Contact Page
-![Contact Page](./screenshots/contact.png)
-
 ## 🌟 Features
 
 ### Core Features
