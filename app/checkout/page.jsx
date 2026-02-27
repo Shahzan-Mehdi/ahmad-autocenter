@@ -119,7 +119,7 @@ export default function CheckoutPage() {
                 key: process.env.NEXT_PUBLIC_RAZORPAY_KEY_ID,
                 amount: orderData.amount,
                 currency: orderData.currency,
-                name: 'Ahmed Autoparts',
+                name: 'Ahmad Autocenter',
                 description: 'Genuine Bike Spare Parts',
                 image: '/logo.png', // Ensure you have a logo or remove this
                 order_id: orderData.id,

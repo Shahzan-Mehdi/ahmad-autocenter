@@ -10,7 +10,7 @@ export default function AboutPage() {
       {/* Page Header */}
       <div className="bg-gradient-to-r from-dark to-gray-800 text-light py-12">
         <div className="container mx-auto px-4">
-          <h1 className="text-4xl font-bold mb-2">About Ahmed Autoparts</h1>
+          <h1 className="text-4xl font-bold mb-2">About Ahmad Autocenter</h1>
           <p className="text-gray-300">
             Your trusted partner in genuine motorcycle spare parts
           </p>
@@ -24,7 +24,7 @@ export default function AboutPage() {
             <div>
               <h2 className="text-3xl font-bold text-dark mb-4">Our Story</h2>
               <p className="text-gray-600 mb-4 text-lg leading-relaxed">
-                Ahmed Autoparts was founded in 1998 with a simple vision: to provide genuine, high-quality motorcycle spare parts at affordable prices to every bike owner and mechanic in India.
+                Ahmad Autocenter was founded in 1998 with a simple vision: to provide genuine, high-quality motorcycle spare parts at affordable prices to every bike owner and mechanic in India.
               </p>
               <p className="text-gray-600 mb-4 text-lg leading-relaxed">
                 What started as a small shop has grown into a trusted name in the industry. Today, we serve millions of customers including individual bike owners, local mechanics, garages, and retailers across India.
@@ -154,7 +154,7 @@ export default function AboutPage() {
         {/* Why Trust Us */}
         <section className="bg-gray-50 -mx-4 px-4 py-16">
           <div className="container mx-auto">
-            <h2 className="text-3xl font-bold text-dark mb-12 text-center">Why Trust Ahmed Autoparts?</h2>
+            <h2 className="text-3xl font-bold text-dark mb-12 text-center">Why Trust Ahmad Autocenter?</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               <div className="flex gap-4">
                 <FaTrophy className="text-3xl text-primary flex-shrink-0 mt-1" />

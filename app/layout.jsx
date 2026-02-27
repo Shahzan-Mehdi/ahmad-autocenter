@@ -4,33 +4,33 @@ import { AuthProvider } from '@/context/AuthContext';
 import '@/styles/globals.css';
 
 export const metadata = {
-  title: 'Ahmed Autoparts | Genuine Bike Spare Parts at Best Prices in India',
+  title: 'Ahmad Autocenter | Genuine Bike Spare Parts at Best Prices in India',
   description:
-    'Ahmed Autoparts - Your trusted source for genuine motorcycle spare parts in India. Engine parts, brake systems, chains, batteries, and more. Retail and wholesale available. Fast delivery guaranteed.',
+    'Ahmad Autocenter - Your trusted source for genuine motorcycle spare parts in India. Engine parts, brake systems, chains, batteries, and more. Retail and wholesale available. Fast delivery guaranteed.',
   keywords:
     'bike spare parts, motorcycle parts, engine parts, brake pads, chains, batteries, India, retail, wholesale',
-  creator: 'Ahmed Autoparts',
-  metadataBase: new URL('https://ahmedautoparts.com'),
+  creator: 'Ahmad Autocenter',
+  metadataBase: new URL('https://ahmedautocenter.com'),
   openGraph: {
     type: 'website',
     locale: 'en_IN',
-    url: 'https://ahmedautoparts.com',
-    title: 'Ahmed Autoparts | Genuine Bike Spare Parts',
+    url: 'https://ahmedautocenter.com',
+    title: 'Ahmad Autocenter | Genuine Bike Spare Parts',
     description: 'Premium motorcycle spare parts at best prices. Retail & wholesale.',
     images: [
       {
-        url: 'https://via.placeholder.com/1200x630?text=Ahmed+Autoparts',
+        url: 'https://via.placeholder.com/1200x630?text=Ahmad+Autocenter',
         width: 1200,
         height: 630,
-        alt: 'Ahmed Autoparts',
+        alt: 'Ahmad Autocenter',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Ahmed Autoparts',
+    title: 'Ahmad Autocenter',
     description: 'Genuine bike spare parts at best prices',
-    images: ['https://via.placeholder.com/1200x630?text=Ahmed+Autoparts'],
+    images: ['https://via.placeholder.com/1200x630?text=Ahmad+Autocenter'],
   },
   robots: {
     index: true,
