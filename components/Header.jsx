@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { useAuth } from '@/context/AuthContext';
 import useCartStore from '@/store/cartStore';
 import { FaBars, FaTimes, FaPhone, FaShoppingCart, FaUser } from 'react-icons/fa';
@@ -55,13 +56,20 @@ export default function Header() {
         {/* Main Header */}
         <div className="flex justify-between items-center py-4">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-2">
-            <div className="w-12 h-12 bg-primary rounded-lg flex items-center justify-center">
-              <span className="text-light text-2xl font-bold">⚙️</span>
+          <Link href="/" className="flex items-center gap-3">
+            <div className="w-16 h-16 flex items-center justify-center flex-shrink-0">
+              <Image
+                src="/images/logos/ahmad-autocenter-logo.png"
+                alt="Ahmad Autocenter Logo"
+                width={64}
+                height={64}
+                className="w-full h-full object-contain"
+                priority
+              />
             </div>
             <div className="hidden sm:block">
               <h1 className="text-xl font-bold text-primary">Ahmad Autocenter</h1>
-              <p className="text-xs text-gray-400">Genuine Bike Parts</p>
+              <p className="text-xs text-gray-400">Bike Spare Parts & Accessories</p>
             </div>
           </Link>
 

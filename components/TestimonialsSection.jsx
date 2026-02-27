@@ -21,11 +21,10 @@ export default function TestimonialsSection() {
 
         {/* Testimonials Grid */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          {testimonials.map((testimonial, index) => (
+          {testimonials.map((testimonial) => (
             <div
               key={testimonial.id}
-              className="card hover:shadow-custom-lg hover:border-primary animate-fade-in-up"
-              style={{ animationDelay: `${index * 200}ms` }}
+              className="card hover:shadow-custom-lg hover:border-primary"
             >
               {/* Rating */}
               <div className="flex gap-1 mb-4">

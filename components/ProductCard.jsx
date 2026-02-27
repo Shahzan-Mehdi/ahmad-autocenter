@@ -17,24 +17,16 @@ export default function ProductCard({ product }) {
 
   const discount = Math.round(((product.originalPrice - product.price) / product.originalPrice) * 100);
 
-  const [imgSrc, setImgSrc] = useState(product.image);
-
-  // Update state when product changes
-  React.useEffect(() => {
-    setImgSrc(product.image);
-  }, [product.image]);
-
   return (
     <div className="card group h-full flex flex-col">
       {/* Image Container */}
       <div className="relative mb-4 overflow-hidden rounded-lg bg-gray-100 h-48 sm:h-56">
         <Image
-          src={imgSrc || '/images/placeholder.jpg'}
+          src={product.image}
           alt={product.name}
-          fill
-          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-          className="object-cover group-hover:scale-110 transition-transform duration-300"
-          onError={() => setImgSrc('/images/placeholder.jpg')}
+          layout="fill"
+          objectFit="cover"
+          className="group-hover:scale-110 transition-transform duration-300"
         />
         {discount > 0 && (
           <div className="absolute top-2 right-2 bg-primary text-light px-3 py-1 rounded-full text-sm font-bold">
@@ -88,10 +80,11 @@ export default function ProductCard({ product }) {
         {/* Add to Cart Button */}
         <button
           onClick={handleAddToCart}
-          className={`w-full py-2 px-3 rounded-lg font-semibold flex items-center justify-center gap-2 transition-all duration-300 mt-auto ${product.inStock
-            ? 'bg-primary text-light hover:bg-red-700 active:scale-95'
-            : 'bg-gray-300 text-gray-600 cursor-not-allowed'
-            }`}
+          className={`w-full py-2 px-3 rounded-lg font-semibold flex items-center justify-center gap-2 transition-all duration-300 mt-auto ${
+            product.inStock
+              ? 'bg-primary text-light hover:bg-red-700 active:scale-95'
+              : 'bg-gray-300 text-gray-600 cursor-not-allowed'
+          }`}
           disabled={!product.inStock}
         >
           <FaShoppingCart className="text-sm" />

@@ -22,7 +22,7 @@ export default function PrivacyPolicyPage() {
             <section className="mb-8">
               <h2 className="text-2xl font-bold text-dark mb-4">1. Introduction</h2>
               <p className="text-gray-700 mb-4">
-                Ahmad Autocenter ("we", "our", or "us") operates the Ahmad Autocenter website. This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our website and the choices you have associated with that data.
+                Ahmed Autoparts ("we", "our", or "us") operates the Ahmed Autoparts website. This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our website and the choices you have associated with that data.
               </p>
             </section>
 
@@ -59,7 +59,7 @@ export default function PrivacyPolicyPage() {
             <section className="mb-8">
               <h2 className="text-2xl font-bold text-dark mb-4">5. Your Rights</h2>
               <p className="text-gray-700 mb-4">
-                You have the right to request access to, correction of, or deletion of your personal information. You can contact us at info@ahmadautocenter.com with such requests.
+                You have the right to request access to, correction of, or deletion of your personal information. You can contact us at info@ahmedautocenter.com with such requests.
               </p>
             </section>
 
@@ -70,9 +70,9 @@ export default function PrivacyPolicyPage() {
               </p>
               <div className="bg-gray-50 p-4 rounded-lg">
                 <p className="font-semibold">Ahmad Autocenter</p>
-                <p>Email: info@ahmadautocenter.com</p>
-                <p>Phone: +91 98765 43210</p>
-                <p>Address: 123 Main Street, Delhi, India 110001</p>
+                <p>Email: info@ahmedautocenter.com</p>
+                <p>Phone: +91 9559739678</p>
+                <p>Address: 5MV2+CJ3 Hallaur, Domariyaganj, Uttar Pradesh 272189, India</p>
               </div>
             </section>
           </div>

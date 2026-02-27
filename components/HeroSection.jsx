@@ -58,11 +58,11 @@ export default function HeroSection() {
             {/* Stats */}
             <div className="grid grid-cols-3 gap-4 mt-10 pt-10 border-t border-gray-700">
               <div>
-                <p className="text-2xl md:text-3xl font-bold text-primary">10k+</p>
+                <p className="text-2xl md:text-3xl font-bold text-primary">100K+</p>
                 <p className="text-gray-400 text-sm">Products</p>
               </div>
               <div>
-                <p className="text-2xl md:text-3xl font-bold text-primary">5L+</p>
+                <p className="text-2xl md:text-3xl font-bold text-primary">10L+</p>
                 <p className="text-gray-400 text-sm">Happy Customers</p>
               </div>
               <div>
@@ -74,10 +74,10 @@ export default function HeroSection() {
 
           {/* Right Content - Illustration */}
           <div className={`hidden md:flex justify-center items-center transform transition-all duration-1000 ${isLoaded ? 'translate-x-0 opacity-100' : 'translate-x-10 opacity-0'}`}>
-            <div className="relative w-full h-96 animate-float">
+            <div className="relative w-full h-96">
               <div className="absolute inset-0 bg-gradient-to-br from-primary to-red-900 opacity-20 rounded-3xl blur-3xl"></div>
               <div className="relative z-10 h-full flex items-center justify-center">
-                <div className="text-9xl">🏍️</div>
+                <div className="text-9xl animate-bounce">🏍️</div>
               </div>
             </div>
           </div>

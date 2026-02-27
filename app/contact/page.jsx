@@ -75,10 +75,10 @@ export default function ContactPage() {
                 <div>
                   <h3 className="font-bold text-dark mb-1">Email</h3>
                   <a
-                    href="mailto:info@ahmadautocenter.com"
+                    href="mailto:info@ahmedautocenter.com"
                     className="text-primary hover:underline font-semibold"
                   >
-                    info@ahmadautocenter.com
+                    info@ahmedautocenter.com
                   </a>
                   <p className="text-sm text-gray-600 mt-1">24-hour response time</p>
                 </div>
@@ -93,8 +93,9 @@ export default function ContactPage() {
                   <h3 className="font-bold text-dark mb-1">Address</h3>
                   <p className="text-gray-700 font-semibold">Ahmad Autocenter</p>
                   <p className="text-gray-600 text-sm">
-                    Hallaur, Domariyaganj,<br />
-                    Uttar Pradesh 272189
+                    5MV2+CJ3 Hallaur<br />
+                    Domariyaganj, Uttar Pradesh 272189<br />
+                    India
                   </p>
                 </div>
               </div>
@@ -244,11 +245,37 @@ export default function ContactPage() {
               height="100%"
               frameBorder="0"
               style={{ border: 0 }}
-              src="https://maps.google.com/maps?q=Ahmad+Auto+Center+Hallaur+Domariyaganj+Uttar+Pradesh+272189&t=&z=13&ie=UTF8&iwloc=&output=embed"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3626.8874464772466!2d83.37220047509891!3d26.45225922302471!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3993e5c07d7d7d7d%3A0xc9c9c9c9c9c9c9c9!2s5MV2%2BCJ3%20Ahmad%20Auto%20Center%20Hallaur!5e0!3m2!1sen!2sin!4v1695000000000"
               allowFullScreen=""
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
             ></iframe>
+          </div>
+          <div className="mt-6 p-4 bg-red-50 border-2 border-primary rounded-lg">
+            <div className="flex items-start gap-3">
+              <span className="text-2xl">📍</span>
+              <div>
+                <h3 className="font-bold text-dark mb-2">Ahmad Autocenter</h3>
+                <p className="text-gray-700 font-semibold mb-1">5MV2+CJ3, Hallaur</p>
+                <p className="text-gray-600 text-sm mb-3">
+                  Domariyaganj, Uttar Pradesh 272189<br />
+                  India
+                </p>
+                <div className="space-y-2">
+                  <a 
+                    href="https://maps.google.com/?q=5MV2+CJ3+Ahmad+Autocenter+Hallaur+Domariyaganj" 
+                    target="_blank" 
+                    rel="noopener noreferrer" 
+                    className="inline-block text-primary hover:underline font-semibold text-sm"
+                  >
+                    🗺️ Open in Google Maps
+                  </a>
+                  <p className="text-xs text-gray-500">
+                    Plus Code: <span className="font-mono bg-gray-100 px-2 py-1 rounded">5MV2+CJ3</span>
+                  </p>
+                </div>
+              </div>
+            </div>
           </div>
         </section>
 
@@ -256,7 +283,7 @@ export default function ContactPage() {
         <section className="bg-gray-50 -mx-4 px-4 py-16 rounded-xl">
           <div className="container mx-auto">
             <h2 className="text-2xl font-bold text-dark mb-8 text-center">Frequently Asked Questions</h2>
-
+            
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div className="card">
                 <h3 className="font-bold text-dark mb-2">What are your delivery times?</h3>

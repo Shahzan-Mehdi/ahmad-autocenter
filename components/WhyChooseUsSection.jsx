@@ -1,6 +1,7 @@
 'use client';
 
 import React from 'react';
+import { services } from '@/data/products';
 import { FaCheckCircle, FaTruck, FaShieldAlt, FaHeadset } from 'react-icons/fa';
 
 export default function WhyChooseUsSection() {
@@ -33,7 +34,7 @@ export default function WhyChooseUsSection() {
         {/* Section Header */}
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold text-dark mb-3">
-            Why Choose Ahmad Autocenter?
+            Why Choose Ahmed Autoparts?
           </h2>
           <p className="text-gray-600 max-w-2xl mx-auto">
             We are committed to providing the best quality spare parts with exceptional customer service
@@ -45,8 +46,7 @@ export default function WhyChooseUsSection() {
           {features.map((feature, index) => (
             <div
               key={index}
-              className="card text-center hover:border-primary hover:shadow-custom-lg animate-fade-in-up"
-              style={{ animationDelay: `${index * 150}ms` }}
+              className="card text-center hover:border-primary hover:shadow-custom-lg"
             >
               <div className="flex justify-center mb-4">
                 {feature.icon}
@@ -69,11 +69,11 @@ export default function WhyChooseUsSection() {
               <p className="text-red-100">Experience in Industry</p>
             </div>
             <div>
-              <h3 className="text-3xl md:text-4xl font-bold mb-2">10k+</h3>
+              <h3 className="text-3xl md:text-4xl font-bold mb-2">100K+</h3>
               <p className="text-red-100">Premium Products</p>
             </div>
             <div>
-              <h3 className="text-3xl md:text-4xl font-bold mb-2">5 Lakh+</h3>
+              <h3 className="text-3xl md:text-4xl font-bold mb-2">10 Lakh+</h3>
               <p className="text-red-100">Satisfied Customers</p>
             </div>
           </div>

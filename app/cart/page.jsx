@@ -1,6 +1,6 @@
 'use client';
 
-import React from 'react';
+import React, { useState } from 'react';
 import Link from 'next/link';
 import useCartStore from '@/store/cartStore';
 import Image from 'next/image';
@@ -11,8 +11,55 @@ export default function CartPage() {
   const removeFromCart = useCartStore((state) => state.removeFromCart);
   const updateQuantity = useCartStore((state) => state.updateQuantity);
 
+  const [showWhatsAppForm, setShowWhatsAppForm] = useState(false);
+  const [customerInfo, setCustomerInfo] = useState({
+    name: '',
+    phone: '',
+    address: '',
+  });
+
   const totalPrice = cart.reduce((total, item) => total + item.price * item.quantity, 0);
   const totalItems = cart.reduce((count, item) => count + item.quantity, 0);
+  const taxAmount = Math.round(totalPrice * 0.05);
+  const finalTotal = Math.round(totalPrice + taxAmount);
+
+  const generateDetailedWhatsAppMessage = () => {
+    let message = '🛒 *ORDER DETAILS*\n\n';
+    message += `👤 *Customer Name:* ${customerInfo.name}\n`;
+    message += `📱 *Phone:* ${customerInfo.phone}\n`;
+    message += `📍 *Address:* ${customerInfo.address}\n\n`;
+    message += '━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n';
+    message += '*📦 PRODUCT DETAILS:*\n\n';
+
+    cart.forEach((item, index) => {
+      message += `${index + 1}. *${item.name}*\n`;
+      message += `   Price: ₹${item.price}\n`;
+      message += `   Quantity: ${item.quantity}\n`;
+      message += `   Subtotal: ₹${item.price * item.quantity}\n`;
+      message += `   Image: ${item.image}\n\n`;
+    });
+
+    message += '━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n';
+    message += '*💰 BILLING SUMMARY:*\n\n';
+    message += `Subtotal: ₹${totalPrice}\n`;
+    message += `Shipping: FREE 🎉\n`;
+    message += `Tax (5%): ₹${taxAmount}\n`;
+    message += `*TOTAL: ₹${finalTotal}*\n\n`;
+    message += `Total Items: ${totalItems}\n\n`;
+    message += '━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n';
+    message += 'Please confirm this order. Thank you! 🙏';
+
+    return encodeURIComponent(message);
+  };
+
+  const handleWhatsAppOrder = () => {
+    if (!customerInfo.name || !customerInfo.phone || !customerInfo.address) {
+      alert('Please fill in all customer details');
+      return;
+    }
+    const message = generateDetailedWhatsAppMessage();
+    window.open(`https://wa.me/919559739678?text=${message}`, '_blank');
+  };
 
   if (cart.length === 0) {
     return (
@@ -134,19 +181,64 @@ export default function CartPage() {
                 </span>
               </div>
 
-              <Link
-                href="/checkout"
-                className="w-full block text-center bg-primary text-light px-6 py-3 rounded-lg font-semibold hover:bg-red-700 transition mb-3"
-              >
-                Proceed to Checkout
-              </Link>
+              <div className="space-y-3">
+                <Link
+                  href="/checkout"
+                  className="w-full block text-center bg-primary text-light px-6 py-3 rounded-lg font-semibold hover:bg-red-700 transition"
+                >
+                  Proceed to Checkout
+                </Link>
 
-              <Link
-                href="/products"
-                className="w-full block text-center border-2 border-primary text-primary px-6 py-3 rounded-lg font-semibold hover:bg-primary hover:text-light transition"
-              >
-                Continue Shopping
-              </Link>
+                <button
+                  onClick={() => setShowWhatsAppForm(!showWhatsAppForm)}
+                  className="w-full block text-center bg-green-600 text-light px-6 py-3 rounded-lg font-semibold hover:bg-green-700 transition"
+                >
+                  Order via WhatsApp
+                </button>
+
+                <Link
+                  href="/products"
+                  className="w-full block text-center border-2 border-primary text-primary px-6 py-3 rounded-lg font-semibold hover:bg-primary hover:text-light transition"
+                >
+                  Continue Shopping
+                </Link>
+              </div>
+
+              {/* WhatsApp Order Form */}
+              {showWhatsAppForm && (
+                <div className="mt-6 p-4 bg-green-50 rounded-lg border-2 border-green-200">
+                  <h3 className="font-bold text-green-800 mb-4">📱 Enter Your Details</h3>
+                  <div className="space-y-3">
+                    <input
+                      type="text"
+                      placeholder="Full Name"
+                      value={customerInfo.name}
+                      onChange={(e) => setCustomerInfo({ ...customerInfo, name: e.target.value })}
+                      className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500"
+                    />
+                    <input
+                      type="tel"
+                      placeholder="Phone Number (e.g., 9876543210)"
+                      value={customerInfo.phone}
+                      onChange={(e) => setCustomerInfo({ ...customerInfo, phone: e.target.value })}
+                      className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500"
+                    />
+                    <textarea
+                      placeholder="Delivery Address"
+                      value={customerInfo.address}
+                      onChange={(e) => setCustomerInfo({ ...customerInfo, address: e.target.value })}
+                      rows="3"
+                      className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500"
+                    />
+                    <button
+                      onClick={handleWhatsAppOrder}
+                      className="w-full bg-green-600 text-light px-4 py-2 rounded-lg font-semibold hover:bg-green-700 transition"
+                    >
+                      ✓ Send Order via WhatsApp
+                    </button>
+                  </div>
+                </div>
+              )}
 
               <div className="mt-6 p-4 bg-blue-50 rounded-lg text-sm text-blue-800">
                 <p className="font-semibold mb-2">💡 Quick Tip</p>

@@ -33,12 +33,11 @@ export default function CategoriesSection() {
 
         {/* Categories Grid */}
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">
-          {categories.map((category, index) => (
+          {categories.map((category) => (
             <Link
               key={category}
               href={`/products?category=${encodeURIComponent(category)}`}
-              className="card group cursor-pointer text-center hover:border-primary animate-fade-in-up"
-              style={{ animationDelay: `${index * 100}ms` }}
+              className="card group cursor-pointer text-center hover:border-primary"
             >
               <div className="text-5xl mb-4 group-hover:scale-125 transition-transform duration-300">
                 {categoryIcons[category] || '📦'}
